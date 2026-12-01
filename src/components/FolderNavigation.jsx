@@ -5,17 +5,25 @@ import './FolderNavigation.css';
 function FolderNavigation() {
   return (
     <nav className="folder-navigation">
+
       <NavLink to="/" end className="folder-tab">
-        SPACE
+        <span className="nav-dot">.</span>
+        <em>my</em>
+        <span>SPACE</span>
       </NavLink>
 
       <NavLink to="/experience" className="folder-tab">
-        EXPERIENCE
+        <span className="nav-dot">.</span>
+        <em>my</em>
+        <span>EXPERIENCE</span>
       </NavLink>
 
       <NavLink to="/projects" className="folder-tab">
-        PROJECTS
+        <span className="nav-dot">.</span>
+        <em>my</em>
+        <span>PROJECTS</span>
       </NavLink>
+
     </nav>
   );
 }

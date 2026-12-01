@@ -44,3 +44,17 @@ button,
 a {
   font: inherit;
 }
+
+/* Global paper-white background */
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  background-color: #F8F6F1;
+}
+
+body {
+  background-color: #F8F6F1;
+}
